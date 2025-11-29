@@ -21,6 +21,7 @@ The blob pushes the boulder up the three rows of sloped tiles by simply going fo
 It has just enough stamina to reach the top of the slope, where it is met with a flowing river. With nowhere else to go but up, it continues onwards and gets swallowed by the river as the screen fades to black.
 
 > "I drowned in my sorrows. My lungs suffocate the way they always have."
+
 > "But I must push the boulder to the top."
 
 The blob respawns, now as a fish, alongside the boulder in front of the river. The fish will no longer be drowned by the river; however, the river flow still pushes it and the boulder, and if either falls off the region, the fish faints and respawns. The fish moves faster than the boulder is pushed by the river, so it pushes the boulder onto it, returns to land, and catches up with the boulder to push it onto the other side.
@@ -30,6 +31,7 @@ The fish and boulder are challenged by another long ramp with blocking trees and
 The fish is now met with a patch of mud. It does not have the strength to escape the mud and sinks to the bottom.
 
 > "I foundered into the mire. My legs crumble under the weight of it all."
+
 > "But I must push the boulder to the top."
 
 The fish respawns, now as a reptile, alongside the boulder in front of the mud. The reptile will no longer get stuck in the mud; however, the mud still gradually swallows the reptile and the boulder, and if either is swallowed by being there for too long, the reptile faints and respawn. The boulder takes a reasonable amount of time before getting swallowed by the mud, so the reptile can push it forward before they both gets consumed.
@@ -39,6 +41,7 @@ The reptile and boulder are challenged by a ramp with mud puddles and blocking t
 The reptile pushes the boulder up another simple ramp before suddenly being lunged at by a vulture sideways, dying.
 
 > "I was visited by the Grim Reaper. They took from me an unbeating heart."
+
 > "But I must push the boulder to the top."
 
 The reptile respawns, now as a human, alongside the boulder in front of the unaware vulture. The vulture, upon noticing, will wait until there is not an obstacle between it and its target before lunging at the primate, with an indicator of where it's aimed at. If it hits the primate, the primate faints and respawns. Else, the vulture gets stunned and stays in place for a few seconds before attacking again; if the boulder rolls over the vulture while it is stunned, it dies permanently.
@@ -48,14 +51,19 @@ The human navigates over a few more ramps, where not only must it deals with the
 At the end, the human is face-to-face with an impossibly long ramp with no obstacles. It pushes and pushes the boulder upwards, but eventually run out of stamina. Instead of fainting, it is stuck in place, as the screen fades to black.
 
 > "I must push the boulder to the top."
+
 > "There, I hope to find a cliff, where I can push the boulder off and destroy it once and for all."
+
 > "But there is no cliff ahead. It keeps going."
+
 > "I don't have the strength to push anymore."
 
 Three choices appear.
 
 > Stop
-> Keep going
+
+> Keep pushing
+
 > Accept
 
 If "Stop" is chosen, the boulder rolls over the human and crushes it, taking them to the start of the ramp.
