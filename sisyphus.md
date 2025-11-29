@@ -74,6 +74,6 @@ If "Accept" is chosen, the human moves from pushing against the boulder to embra
 
 As it reaches the flat ground, where there indeed had been no cliff, the boulder sees color in the forest, instead of the gloomy dark forest it had been stuck in. The boulder stops moving. After a while, a new, different gray blob appears, saying:
 
-> "I must push the boulder."
+> "I must push the boulder to the top."
 
 As it approaches the boulder, the screen fades to black.
